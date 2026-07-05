@@ -39,7 +39,7 @@ uvicorn main:app --reload
 
 Если выдаёт ошибку на "uvicorn main:app --reload", то попробуйте:
 ```
-python -m pip install -r requirements.txt
+python -m uvicorn main:app --reload
 ```
 
 Бэкенд запустится на http://localhost:8000.
